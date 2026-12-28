@@ -1,0 +1,48 @@
+name: Build Modern Warfare Drone Arsenal
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'behavior_pack/**'
+      - 'resource_pack/**'
+      - '.github/workflows/build-addon.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate JSON files
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          for folder in ("behavior_pack", "resource_pack"):
+              for path in Path(folder).rglob("*.json"):
+                  json.loads(path.read_text(encoding="utf-8"))
+                  print("OK:", path)
+          PY
+
+      - name: Build Minecraft packs
+        run: |
+          set -e
+          mkdir -p dist
+          (cd behavior_pack && zip -qr ../dist/Modern_Warfare_BP.mcpack .)
+          (cd resource_pack && zip -qr ../dist/Modern_Warfare_RP.mcpack .)
+          (cd dist && zip -q Modern_Warfare_Drone_Arsenal.mcaddon Modern_Warfare_BP.mcpack Modern_Warfare_RP.mcpack)
+          unzip -t dist/Modern_Warfare_Drone_Arsenal.mcaddon
+
+      - name: Upload add-on
+        uses: actions/upload-artifact@v4
+        with:
+          name: Modern-Warfare-Drone-Arsenal
+          path: dist/Modern_Warfare_Drone_Arsenal.mcaddon
+          if-no-files-found: error
+          retention-days: 30
