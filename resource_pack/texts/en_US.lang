@@ -1,1 +1,5 @@
-item.mwd:drone_controller.name=Recon Drone Controller
+item.mwd:drone_controller.name=UAV Control Remote
+item.mwd:drone_launch_kit.name=UAV Launch Kit
+item.mwd:synthetic_fuel_canister.name=Game Fuel Canister
+item.mwd:tactical_map.name=Tactical Map
+itemGroup.name.mwd_weapons=Weapons
