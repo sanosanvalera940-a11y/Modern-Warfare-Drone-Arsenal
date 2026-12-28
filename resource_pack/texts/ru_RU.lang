@@ -1,1 +1,5 @@
-item.mwd:drone_controller.name=Пульт разведывательного дрона
+item.mwd:drone_controller.name=Пульт управления БПЛА
+item.mwd:drone_launch_kit.name=Комплект запуска БПЛА
+item.mwd:synthetic_fuel_canister.name=Канистра игрового топлива
+item.mwd:tactical_map.name=Тактическая карта
+itemGroup.name.mwd_weapons=Оружие
