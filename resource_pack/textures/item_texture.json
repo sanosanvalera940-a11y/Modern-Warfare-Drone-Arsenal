@@ -4,6 +4,15 @@
   "texture_data": {
     "drone_controller": {
       "textures": "textures/items/drone_controller"
+    },
+    "drone_launch_kit": {
+      "textures": "textures/items/drone_controller"
+    },
+    "synthetic_fuel_canister": {
+      "textures": "textures/items/drone_controller"
+    },
+    "tactical_map": {
+      "textures": "textures/items/drone_controller"
     }
   }
 }
