@@ -1,0 +1,54 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Modern Warfare: Drone Arsenal",
+    "description": "Arcade drone equipment and reconnaissance gameplay for Bedrock 1.21.72.",
+    "uuid": "a17f6c21-9d4b-4e83-8a62-1b5d7f30c901",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      60
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "b28a7d32-ae5c-4f94-9b73-2c6e8a41d012",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "c39b8e43-bf6d-40a5-ac84-3d7f9b52e123",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.17.0"
+    },
+    {
+      "uuid": "d49c9f54-6a7e-4b16-8d95-4e80ac63f234",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
