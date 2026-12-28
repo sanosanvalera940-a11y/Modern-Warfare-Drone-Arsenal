@@ -4,19 +4,19 @@
     {
       "description": {
         "identifier": "geometry.mwd.recon_drone",
-        "texture_width": 64,
-        "texture_height": 64,
-        "visible_bounds_width": 2.5,
-        "visible_bounds_height": 1.5,
+        "texture_width": 128,
+        "texture_height": 128,
+        "visible_bounds_width": 5.5,
+        "visible_bounds_height": 2.5,
         "visible_bounds_offset": [
           0,
-          0.4,
+          0.5,
           0
         ]
       },
       "bones": [
         {
-          "name": "body",
+          "name": "fuselage",
           "pivot": [
             0,
             0,
@@ -25,186 +25,212 @@
           "cubes": [
             {
               "origin": [
-                -3,
+                -2,
                 -1,
-                -5
+                -12
               ],
               "size": [
-                6,
+                4,
                 2,
-                10
+                24
               ],
               "uv": [
                 0,
                 0
               ]
+            },
+            {
+              "origin": [
+                -1.5,
+                -0.6,
+                -15
+              ],
+              "size": [
+                3,
+                1.2,
+                4
+              ],
+              "uv": [
+                0,
+                28
+              ]
+            },
+            {
+              "origin": [
+                -1.8,
+                -0.8,
+                10
+              ],
+              "size": [
+                3.6,
+                1.6,
+                3
+              ],
+              "uv": [
+                0,
+                36
+              ]
             }
           ]
         },
         {
-          "name": "front_left_arm",
+          "name": "main_wing",
           "pivot": [
-            -2,
             0,
-            -3
+            0,
+            -1
           ],
           "cubes": [
             {
               "origin": [
-                -10,
-                -0.5,
+                -23,
+                -0.4,
+                -3
+              ],
+              "size": [
+                46,
+                0.8,
+                7
+              ],
+              "uv": [
+                0,
+                44
+              ]
+            },
+            {
+              "origin": [
+                -23,
+                -0.2,
                 -4
               ],
               "size": [
-                8,
-                1,
-                2
-              ],
-              "uv": [
-                0,
-                16
-              ]
-            },
-            {
-              "origin": [
-                -11,
-                -0.5,
-                -5
-              ],
-              "size": [
-                3,
-                1,
-                4
-              ],
-              "uv": [
-                0,
-                20
-              ]
-            }
-          ]
-        },
-        {
-          "name": "front_right_arm",
-          "pivot": [
-            2,
-            0,
-            -3
-          ],
-          "cubes": [
-            {
-              "origin": [
-                2,
-                -0.5,
-                -4
-              ],
-              "size": [
-                8,
-                1,
-                2
-              ],
-              "uv": [
-                0,
-                16
-              ]
-            },
-            {
-              "origin": [
-                8,
-                -0.5,
-                -5
-              ],
-              "size": [
-                3,
-                1,
-                4
-              ],
-              "uv": [
-                0,
-                20
-              ]
-            }
-          ]
-        },
-        {
-          "name": "rear_left_arm",
-          "pivot": [
-            -2,
-            0,
-            3
-          ],
-          "cubes": [
-            {
-              "origin": [
-                -10,
-                -0.5,
-                2
-              ],
-              "size": [
-                8,
-                1,
-                2
-              ],
-              "uv": [
-                0,
-                16
-              ]
-            },
-            {
-              "origin": [
-                -11,
-                -0.5,
+                46,
+                0.4,
                 1
               ],
-              "size": [
-                3,
-                1,
-                4
-              ],
               "uv": [
                 0,
-                20
+                56
               ]
             }
           ]
         },
         {
-          "name": "rear_right_arm",
+          "name": "tail_left",
           "pivot": [
-            2,
+            -1,
             0,
-            3
+            8
           ],
           "cubes": [
             {
               "origin": [
-                2,
-                -0.5,
-                2
+                -8,
+                -0.3,
+                6
               ],
               "size": [
-                8,
-                1,
-                2
+                7,
+                0.6,
+                3
               ],
               "uv": [
                 0,
-                16
+                60
+              ]
+            }
+          ]
+        },
+        {
+          "name": "tail_right",
+          "pivot": [
+            1,
+            0,
+            8
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1,
+                -0.3,
+                6
+              ],
+              "size": [
+                7,
+                0.6,
+                3
+              ],
+              "uv": [
+                0,
+                60
+              ]
+            }
+          ]
+        },
+        {
+          "name": "engine",
+          "pivot": [
+            0,
+            0,
+            11
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.2,
+                -1.2,
+                11
+              ],
+              "size": [
+                2.4,
+                2.4,
+                3
+              ],
+              "uv": [
+                0,
+                68
               ]
             },
             {
               "origin": [
-                8,
-                -0.5,
-                1
+                -0.25,
+                -0.25,
+                14
               ],
               "size": [
-                3,
-                1,
-                4
+                0.5,
+                0.5,
+                2
               ],
               "uv": [
                 0,
-                20
+                76
+              ]
+            }
+          ]
+        },
+        {
+          "name": "camera",
+          "pivot": [
+            0,
+            -1,
+            -8
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.7,
+                -1.7,
+                -9
+              ],
+              "size": [
+                1.4,
+                0.8,
+                1.5
+              ],
+              "uv": [
+                0,
+                84
               ]
             }
           ]
