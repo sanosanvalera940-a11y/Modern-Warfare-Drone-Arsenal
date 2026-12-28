@@ -15,16 +15,16 @@
         ]
       },
       "minecraft:health": {
-        "value": 30,
-        "max": 30
+        "value": 100,
+        "max": 100
       },
       "minecraft:collision_box": {
-        "width": 0.9,
-        "height": 0.35
+        "width": 3.8,
+        "height": 1.1
       },
       "minecraft:physics": {
         "has_gravity": false,
-        "has_collision": true
+        "has_collision": false
       },
       "minecraft:pushable": {
         "is_pushable": false,
@@ -34,7 +34,7 @@
       "minecraft:damage_sensor": {
         "triggers": [
           {
-            "cause": "fall",
+            "cause": "all",
             "deals_damage": false
           }
         ]
