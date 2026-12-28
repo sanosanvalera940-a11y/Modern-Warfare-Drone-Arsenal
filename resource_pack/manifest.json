@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Modern Warfare: Drone Arsenal Resources",
+    "description": "Models and textures for Modern Warfare: Drone Arsenal.",
+    "uuid": "d49c9f54-6a7e-4b16-8d95-4e80ac63f234",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      60
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "e5ad0a65-7b8f-4c27-9ea6-5f91bd74a345",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
