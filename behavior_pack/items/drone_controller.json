@@ -6,13 +6,17 @@
     },
     "components": {
       "minecraft:display_name": {
-        "value": "Recon Drone Controller"
+        "value": "Пульт управления БПЛА"
       },
       "minecraft:icon": {
         "texture": "drone_controller"
       },
       "minecraft:max_stack_size": 1,
-      "minecraft:hand_equipped": true
+      "minecraft:hand_equipped": true,
+      "minecraft:menu_category": {
+        "category": "equipment",
+        "group": "itemGroup.name.mwd_weapons"
+      }
     }
   }
 }
