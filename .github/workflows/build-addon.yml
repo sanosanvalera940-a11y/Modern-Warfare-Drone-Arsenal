@@ -8,6 +8,7 @@ on:
       - 'behavior_pack/**'
       - 'resource_pack/**'
       - '.github/workflows/build-addon.yml'
+      - 'README.md'
 
 permissions:
   contents: read
@@ -29,6 +30,9 @@ jobs:
                   json.loads(path.read_text(encoding="utf-8"))
                   print("OK:", path)
           PY
+
+      - name: Check JavaScript syntax
+        run: node --input-type=module --check < behavior_pack/scripts/main.js
 
       - name: Build Minecraft packs
         run: |
