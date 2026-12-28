@@ -1,42 +1,49 @@
 # Modern Warfare: Drone Arsenal
 
-An arcade-style Minecraft Bedrock add-on project targeting Bedrock 1.21.72.
+Arcade military-style add-on prototype for Minecraft Bedrock 1.21.72.
 
 ## Current prototype
 
-- Adds a Recon Drone Controller item.
-- Using the controller deploys a floating Recon Drone a short distance in front of the player.
-- Includes separate Behavior Pack and Resource Pack.
-- GitHub Actions packages both packs into a `.mcaddon` artifact.
+- **Weapons** creative inventory group: controller, launch kit, game-fuel canister, and tactical map.
+- **Fictional UAV "Skat"**: enlarged fixed-wing aircraft-style model (not a replica of a real weapon).
+- **Launch kit**: deploys the aircraft into the world.
+- **Tactical map**: aim at a block and use the map to set a waypoint; coordinates are shown in chat.
+- **Control remote**: starts the in-game autopilot toward the waypoint.
+- **Game-fuel canister**: restores the add-on's abstract in-game energy reserve.
+- Separate Behavior Pack and Resource Pack; GitHub Actions builds the .mcaddon.
 
-This is an early playable foundation, not the complete arsenal yet. Advanced flight controls, additional fictional drone types, visual effects, and arcade combat features are planned for later iterations.
+The waypoint and aircraft state are currently session-only. This is an early prototype: it does not yet include a full-screen map UI, animated propeller, detailed sound design, damage model, or a complete weapon arsenal.
 
 ## Install
 
-1. Download the latest `Modern-Warfare-Drone-Arsenal` artifact from the repository's **Actions** tab.
-2. Extract the downloaded artifact ZIP. Inside it is `Modern_Warfare_Drone_Arsenal.mcaddon`.
-3. Open the `.mcaddon` file on Android and choose Minecraft.
-4. Activate both **Modern Warfare: Drone Arsenal** packs in a world. Enable the required Script/Beta APIs only if Minecraft prompts for them.
+1. Open the latest successful workflow under **Actions**.
+2. Download the `Modern-Warfare-Drone-Arsenal` artifact ZIP.
+3. Extract it; inside is `Modern_Warfare_Drone_Arsenal.mcaddon`.
+4. Open the `.mcaddon` file on Android and import it into Minecraft.
+5. Activate both **Modern Warfare: Drone Arsenal** packs in world settings.
 
-## Get the controller
+## Get equipment
 
-Use this command in a world with cheats enabled:
+With cheats enabled, use:
 
 ```mcfunction
+/give @s mwd:drone_launch_kit
+/give @s mwd:tactical_map
 /give @s mwd:drone_controller
+/give @s mwd:synthetic_fuel_canister
 ```
 
-Then hold the controller and use it to deploy a reconnaissance drone.
+## Basic controls
+
+1. Use the **Launch Kit** to deploy the fictional UAV.
+2. Look at a block at the destination and use the **Tactical Map** to set a waypoint.
+3. Use the **Control Remote** to start the in-game autopilot.
+4. Use the **Game-Fuel Canister** to restore the abstract game energy reserve.
 
 ## Build
 
-The workflow `.github/workflows/build-addon.yml` runs on pushes to `main` that modify either pack, and can also be started manually from **Actions → Build Modern Warfare Drone Arsenal → Run workflow**.
+The workflow `.github/workflows/build-addon.yml` validates JSON and packages the Behavior Pack and Resource Pack into `.mcaddon`. It runs on pack changes and can also be started manually from **Actions → Build Modern Warfare Drone Arsenal → Run workflow**.
 
-The workflow validates all JSON files and creates:
-- `Modern_Warfare_BP.mcpack`
-- `Modern_Warfare_RP.mcpack`
-- `Modern_Warfare_Drone_Arsenal.mcaddon`
+## Scope
 
-## Safety and scope
-
-All equipment is fictional and designed for game-style play. The project does not model real-world targeting or weapon-system operation.
+All equipment and behavior are fictional game mechanics. The add-on does not model real-world aircraft construction, fuel systems, targeting, or weapon operation.
